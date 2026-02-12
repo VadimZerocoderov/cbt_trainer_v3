@@ -1,0 +1,17 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore Python cache and environments
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+
+# Ignore logs and local data
+/data/logs/
+*.jsonl
+
+# Ignore config secrets
+.env
