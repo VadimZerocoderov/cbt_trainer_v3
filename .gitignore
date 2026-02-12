@@ -18,3 +18,5 @@ venv/
 
 Keys.docx
 ~$Keys.docx
+
+*.docx
